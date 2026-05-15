@@ -1,0 +1,6 @@
+__pycache__/
+venv/
+thumbs.db
+*.key
+.env
+credentiais.json
